@@ -16,7 +16,8 @@ Chemical data online is mostly unsourced, unsigned, and unfalsifiable. ChemField
 
 | Repo | Role |
 |---|---|
-| [**openchem**](https://github.com/ChemField/openchem) | Flagship — the ChemField composition dataset (`chemfield-compositions.json`), aliases, validation, and the 5mart/OriginTrail publication path |
+| [**chemfield**](https://github.com/ChemField/chemfield) | Flagship — installable Python package (`pip install chemfield`): signed composition records, mass-balance validation, leaching benchmarks (roadmap) |
+| [**openchem**](https://github.com/ChemField/openchem) | The ChemField composition dataset (`chemfield-compositions.json`), aliases, validation, and the 5mart/OriginTrail publication path |
 | [**closedchem**](https://github.com/ChemField/closedchem) | Permissioned field with one-way OpenChem assimilation — for data that must stay gated while still consuming the open corpus |
 | [**chemfield.github.io**](https://chemfield.github.io) | Live backlog board — every open task across the org, written as agent-ready specs |
 
